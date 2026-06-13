@@ -1,0 +1,18 @@
+{
+  "" : {
+    "dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/PaceMatch-master.d",
+    "diagnostics" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/PaceMatch-master.dia",
+    "emit-module-dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/PaceMatch-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/PaceMatch-master-emit-module.dia",
+    "swift-dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/PaceMatch-master.swiftdeps"
+  },
+  "/Users/Blum/Documents/Ray App/PaceMatch/BlankApp.swift" : {
+
+  },
+  "/Users/Blum/Documents/Ray App/PaceMatch/ContentView.swift" : {
+
+  },
+  "/Users/Blum/Documents/Ray App/PaceMatch/SpotifyService.swift" : {
+
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : true,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "5c7c36744db83a5c7b8d97b9bff2b71b24249e0584b498958ee9a8b2abdf3e7a"
+    }
+  ],
+  "containerPath" : "/Users/Blum/Documents/Ray App/PaceMatch.xcodeproj",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "indexbuild",
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/Build/Products",
+      "derivedDataPath" : "/Users/Blum/Documents/Ray App/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/PrecompiledHeaders",
+      "indexRegularBuildIntermediatesPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex",
+      "indexRegularBuildProductsPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Products",
+      "pchPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "qos" : "utility",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

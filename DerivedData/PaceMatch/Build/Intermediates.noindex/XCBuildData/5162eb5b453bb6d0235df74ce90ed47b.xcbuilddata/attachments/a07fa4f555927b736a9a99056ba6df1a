@@ -1,0 +1,48 @@
+{
+  "" : {
+    "diagnostics" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/PaceMatch-master.dia",
+    "emit-module-dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/PaceMatch-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/PaceMatch-master-emit-module.dia",
+    "swift-dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/PaceMatch-master.swiftdeps"
+  },
+  "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/Blum/Documents/Ray App/PaceMatch/BlankApp.swift" : {
+    "const-values" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/BlankApp.swiftconstvalues",
+    "dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/BlankApp.d",
+    "diagnostics" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/BlankApp.dia",
+    "index-unit-output-path" : "/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/BlankApp.o",
+    "llvm-bc" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/BlankApp.bc",
+    "object" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/BlankApp.o",
+    "swift-dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/BlankApp.swiftdeps",
+    "swiftmodule" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/BlankApp~partial.swiftmodule"
+  },
+  "/Users/Blum/Documents/Ray App/PaceMatch/ContentView.swift" : {
+    "const-values" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/Blum/Documents/Ray App/PaceMatch/SpotifyService.swift" : {
+    "const-values" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/SpotifyService.swiftconstvalues",
+    "dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/SpotifyService.d",
+    "diagnostics" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/SpotifyService.dia",
+    "index-unit-output-path" : "/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/SpotifyService.o",
+    "llvm-bc" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/SpotifyService.bc",
+    "object" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/SpotifyService.o",
+    "swift-dependencies" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/SpotifyService.swiftdeps",
+    "swiftmodule" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PaceMatch.build/Debug-iphonesimulator/PaceMatch.build/Objects-normal/arm64/SpotifyService~partial.swiftmodule"
+  }
+}

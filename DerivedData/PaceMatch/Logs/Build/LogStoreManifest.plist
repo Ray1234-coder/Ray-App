@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>11</integer>
+	<key>logs</key>
+	<dict>
+		<key>337F0B61-3003-4991-9352-D99CDD6DA937</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>337F0B61-3003-4991-9352-D99CDD6DA937.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>PaceMatch project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>PaceMatch</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project PaceMatch with scheme PaceMatch</string>
+			<key>timeStartedRecording</key>
+			<real>803006828.25482905</real>
+			<key>timeStoppedRecording</key>
+			<real>803006831.22829998</real>
+			<key>title</key>
+			<string>Building project PaceMatch with scheme PaceMatch</string>
+			<key>uniqueIdentifier</key>
+			<string>337F0B61-3003-4991-9352-D99CDD6DA937</string>
+		</dict>
+		<key>91197902-3248-48E2-9443-D062584C317C</key>
+		<dict>
+			<key>className</key>
+			<string>IDEActivityLogSection</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>91197902-3248-48E2-9443-D062584C317C.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>PaceMatch project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>PaceMatch</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Build PaceMatch</string>
+			<key>timeStartedRecording</key>
+			<real>802966784.01087904</real>
+			<key>timeStoppedRecording</key>
+			<real>802966786.42047405</real>
+			<key>title</key>
+			<string>Build PaceMatch</string>
+			<key>uniqueIdentifier</key>
+			<string>91197902-3248-48E2-9443-D062584C317C</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

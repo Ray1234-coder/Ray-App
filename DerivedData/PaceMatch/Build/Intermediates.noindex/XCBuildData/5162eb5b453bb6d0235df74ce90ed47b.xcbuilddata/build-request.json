@@ -1,0 +1,63 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "5c7c36744db83a5c7b8d97b9bff2b71b24249e0584b498958ee9a8b2abdf3e7a"
+    }
+  ],
+  "containerPath" : "/Users/Blum/Documents/Ray App/PaceMatch.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator18.5",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "i386",
+        "x86_64"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Products",
+      "derivedDataPath" : "/Users/Blum/Documents/Ray App/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/Blum/Documents/Ray App/DerivedData/PaceMatch/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGNING_ALLOWED" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}
